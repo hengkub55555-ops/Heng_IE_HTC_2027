@@ -1,0 +1,8 @@
+{
+  "name": "IE Manpower Forecast & Line Capacity Planner",
+  "description": "Industrial Engineering manpower forecasting, line efficiency optimization, shortage alerting, and daily Excel reporting dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
